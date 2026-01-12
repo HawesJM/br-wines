@@ -1,8 +1,33 @@
 {% extends "base.html" %}
 {%load static %}
 
+{% block page_header %}
+    <div class="container header-container">
+        <div class="row">
+            <div class="cp;">
+
+            </div>
+        </div>
+    </div>
+{% endblock %}
+
 {% block content %}
-<div class="container" style="margin-top: 100px;">
-    <h1>Welcome to Brazil Wines UK</h1>
-    <p>Your gateway to the finest Brazilian wines in the UK.</p>
+<div class="container h-100">
+    <div class="h-100">
+        <div class="row">
+            <h1>Welcome to Brazil Wines UK</h1>
+        </div>
+        <div class="row">
+            <p>Your gateway to the finest Brazilian wines in the UK.</p>
+        </div>
+        <div class="my-5">
+        <h4>
+            
+            <a href="" class="shop-now-button btn btn-lg rounded-0 text-uppercase py-3">
+                Shop now
+            </a>
+        </h4>
+        </div>
+    </div>
+</div>
 {% endblock %}
