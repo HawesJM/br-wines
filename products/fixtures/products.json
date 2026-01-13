@@ -1,0 +1,20 @@
+[
+    {
+      "pk": 1,
+      "model": "products.product",
+      "fields": {
+        "name": "Louis Latour Macon-Lugny",
+        "description": "We've sold this wine for thirty years, and for that whole time it's been a bestseller. Why's it so popular? White Burgundy is a go-to for Chardonnay drinkers, and the Maconnais in particular offers great value. Unlike the northern Cotes, the southern part of Burgundy doesn't have a formalised vineyard hierarchy system. So the wines tend to be a bit more wallet-friendly. Not to mention, Lugny is one of the best regarded villages in the Macon, and Latour one of the most famous houses. Honeyed. Peachy. Crisp. A dream with salty finger foods or a classic Sunday roast chicken. It's proof that sometimes it pays to stick with the old favourites.",
+        "price": 19.99,
+        "size": "750ml",
+        "grape": "Chardonnay",
+        "country": "France",
+        "region": "Burgundy",
+        "category": 2,
+        "image_url": "",
+        "image": "stock-wine-bottle-empty.png",
+        "vintage": 2022
+      }
+    }
+
+]
